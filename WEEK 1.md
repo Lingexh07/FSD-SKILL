@@ -79,6 +79,15 @@ The system will provide a centralized platform where students can enroll in cour
 
 ---
 
+---
+## Project Status
+
+This README describes the project concept, objectives, features, and
+suggested technology stack. Setup instructions and implementation
+details can be added when the application code is available.
+
+---
+
 ## Author
 
 **YOGA LINGESH J**
