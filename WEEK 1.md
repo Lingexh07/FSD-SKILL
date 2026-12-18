@@ -81,7 +81,7 @@ The system will provide a centralized platform where students can enroll in cour
 
 ## Author
 
-**Shree Pranava Ganesh N R**
+**YOGA LINGESH J**
 
 BCA
 
